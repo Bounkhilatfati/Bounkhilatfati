@@ -1,7 +1,8 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb86fc,100:ff79c6&height=200&section=header&text=Fatima%20Ezzahra%20Bounkhilat%20👩‍💻&fontSize=35&fontAlignY=40&desc=Software%20Engineering%20Student%20|%20Full-Stack%20Developer&descAlignY=60&animation=twinkling&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c853,100:a5d6a7&height=200&section=header&text=Fatima%20Ezzahra%20Bounkhilat%20👩‍💻&fontSize=35&fontAlignY=40&desc=Software%20Engineering%20Student%20|%20Full-Stack%20Developer&descAlignY=60&animation=twinkling&fontColor=ffffff" />
 </p>
+
 
 
 # 👋 Hi there, I'm Fatima Ezzahra Bounkhilat
@@ -79,5 +80,6 @@ Active member since 2022 — coordinating events, and managing internal operatio
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff79c6,100:bb86fc&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c853,100:a5d6a7&height=100&section=footer" />
 </p>
+

@@ -74,9 +74,14 @@ Active member since 2022 — coordinating events, and managing internal operatio
 ### 📫 Let’s Connect
 
 <p align="center">
-  <a href="mailto:fatimaezzahra.bounkhilat@gmail.com"><img src="https://img.shields.io/badge/Email-ff79c6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/fatima-ezzahraa-bounkhilat-6b80a3276"><img src="https://img.shields.io/badge/LinkedIn-8a2be2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:fatimaezzahra.bounkhilat@gmail.com">
+    <img src="https://img.shields.io/badge/Email-00c853?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/fatima-ezzahraa-bounkhilat-6b80a3276">
+    <img src="https://img.shields.io/badge/LinkedIn-2e7d32?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
+
 
 <!-- Footer -->
 <p align="center">
